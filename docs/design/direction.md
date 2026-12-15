@@ -166,9 +166,9 @@ Correctifs à inclure dès l'étape 1 ou 5, relevés dans le code actuel :
 
 ### Préparation à la passation : prêt pour Muse, Prose et Forge
 Questions ouvertes, à régler avant l'étape 5 :
-1. **Mode sombre** : le code actuel en a un, la session ne l'a pas abordé. Proposition : pas de mode sombre au lancement (palette papier) ; à confirmer.
+1. ~~**Mode sombre**~~ : **réglé le 2026-12-15** — thème clair seulement au lancement, tokens nommés pour un thème sombre ultérieur ([tokens.md](tokens.md)).
 2. **Fournisseur de tuiles de carte** : coût et conditions d'usage compatibles avec un site statique.
 3. **Échelle de prix** (gratuit / $ / $$… ou fourchettes en dollars).
 4. **Liste définitive des catégories** (6–8 verbes).
 5. **Validation juridique** : Loi 96 (langue) et droit à l'image (photos de personnes).
-6. **Espacement et rayons** : valeurs par défaut ci-dessus à confirmer.
+6. ~~**Espacement et rayons**~~ : **réglé le 2026-12-15** par Muse — grille de 8 px (pas de 12 px), rayons 8/12 px, aucune ombre ; focus à 3 px ([tokens.md](tokens.md)).
