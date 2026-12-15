@@ -28,6 +28,13 @@
       "source": "simota/agent-skills",
       "sourceType": "github"
     },
+    "muse": {
+      "commit": "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730",
+      "computedHash": "f387c4112dd083f93f363ea436336ed0e92678b18c3c26898df67e7db71a410d",
+      "skillPath": "muse/SKILL.md",
+      "source": "simota/agent-skills",
+      "sourceType": "github"
+    },
     "vision": {
       "commit": "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730",
       "computedHash": "b25585e057ba2b2d199a2e1cff3e21bf50e0fe5edadb925247f2c9b845eb8391",
