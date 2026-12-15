@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# installed agent skills (reinstall from skills-lock.json)
+/.agents/skills/
