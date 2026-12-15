@@ -82,8 +82,7 @@
   /* System font stacks: nothing downloaded (direction D3) */
   --font-*: initial;
   --font-heading: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
-    Arial, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   /* Major Third scale (×1.25) from 16px; caption is held at 14px for legibility */
   --text-*: initial;

@@ -12,38 +12,38 @@ Décisions du 2026-12-15 : **thème clair seulement**, nommé pour accueillir un
 
 ## Couleurs
 
-| Utilitaire | Variable | Primitive | Valeur | Contraste | Statut |
-|------------|----------|-----------|--------|-----------|--------|
-| `bg-bg` | `--bg` | `--ofq-paper-100` | #F7F4EE | fond de page | ADOPT |
-| `bg-surface` | `--surface` | `--ofq-paper-50` | #FFFFFF | cartes | ADOPT |
-| `text-fg` | `--fg` | `--ofq-stone-900` | #1F2421 | 14,4:1 papier · 15,8:1 surface | ADOPT |
-| `text-fg-muted` | `--fg-muted` | `--ofq-stone-700` | #5E625C | 5,7:1 papier · 6,2:1 surface | ADOPT |
-| `bg-brand` / `text-brand` | `--brand` | `--ofq-forest-700` | #1F4D36 | 8,8:1 papier · 9,7:1 surface | ADOPT |
-| `bg-brand-hover` | `--brand-hover` | `--ofq-forest-800` | #173D2A | texte blanc 12,1:1 | ADOPT |
-| `text-on-brand` | `--on-brand` | `--ofq-paper-50` | #FFFFFF | 9,7:1 sur forêt | ADOPT |
-| `border-border` | `--border` | `--ofq-paper-300` | #E3DED3 | décoratif seulement (1,2:1) | ADOPT |
-| `border-border-control` | `--border-control` | `--ofq-stone-500` | #858981 | 3,3:1 papier · 3,6:1 surface (≥ 3:1 composants) | ADOPT |
-| `outline-focus` | `--focus` | `--ofq-forest-700` | #1F4D36 | 8,8:1 papier | ADOPT |
+| Utilitaire                | Variable           | Primitive          | Valeur  | Contraste                                       | Statut |
+| ------------------------- | ------------------ | ------------------ | ------- | ----------------------------------------------- | ------ |
+| `bg-bg`                   | `--bg`             | `--ofq-paper-100`  | #F7F4EE | fond de page                                    | ADOPT  |
+| `bg-surface`              | `--surface`        | `--ofq-paper-50`   | #FFFFFF | cartes                                          | ADOPT  |
+| `text-fg`                 | `--fg`             | `--ofq-stone-900`  | #1F2421 | 14,4:1 papier · 15,8:1 surface                  | ADOPT  |
+| `text-fg-muted`           | `--fg-muted`       | `--ofq-stone-700`  | #5E625C | 5,7:1 papier · 6,2:1 surface                    | ADOPT  |
+| `bg-brand` / `text-brand` | `--brand`          | `--ofq-forest-700` | #1F4D36 | 8,8:1 papier · 9,7:1 surface                    | ADOPT  |
+| `bg-brand-hover`          | `--brand-hover`    | `--ofq-forest-800` | #173D2A | texte blanc 12,1:1                              | ADOPT  |
+| `text-on-brand`           | `--on-brand`       | `--ofq-paper-50`   | #FFFFFF | 9,7:1 sur forêt                                 | ADOPT  |
+| `border-border`           | `--border`         | `--ofq-paper-300`  | #E3DED3 | décoratif seulement (1,2:1)                     | ADOPT  |
+| `border-border-control`   | `--border-control` | `--ofq-stone-500`  | #858981 | 3,3:1 papier · 3,6:1 surface (≥ 3:1 composants) | ADOPT  |
+| `outline-focus`           | `--focus`          | `--ofq-forest-700` | #1F4D36 | 8,8:1 papier                                    | ADOPT  |
 
 `border-border` ne doit jamais être le seul repère d'un contrôle interactif : utiliser `border-border-control` pour les champs et les boutons secondaires.
 
 ## Typographie
 
-| Utilitaire | Valeur |
-|------------|--------|
-| `font-heading` | `ui-serif, Georgia, Cambria, "Times New Roman", Times, serif` (h1–h3 par défaut, graisse 500) |
-| `font-body` | `system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif` (corps par défaut) |
+| Utilitaire     | Valeur                                                                                                 |
+| -------------- | ------------------------------------------------------------------------------------------------------ |
+| `font-heading` | `ui-serif, Georgia, Cambria, "Times New Roman", Times, serif` (h1–h3 par défaut, graisse 500)          |
+| `font-body`    | `system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif` (corps par défaut) |
 
 Échelle Major Third (×1,25) à partir de 16 px :
 
-| Utilitaire | Taille | Interligne | Usage |
-|------------|--------|------------|-------|
-| `text-display` | 2,441 rem (39 px) | 1,15 | Titre d'accueil |
-| `text-title` | 1,953 rem (31 px) | 1,2 | h1 de fiche |
-| `text-title-sm` | 1,5625 rem (25 px) | 1,25 | h2, titre de carte |
-| `text-lead` | 1,25 rem (20 px) | 1,45 | Chapeau |
-| `text-body` | 1 rem (16 px) | 1,6 | Texte courant (défaut) |
-| `text-caption` | 0,875 rem (14 px) | 1,45 | Métadonnées ; écart assumé à l'échelle (12,8 px serait trop petit) |
+| Utilitaire      | Taille             | Interligne | Usage                                                              |
+| --------------- | ------------------ | ---------- | ------------------------------------------------------------------ |
+| `text-display`  | 2,441 rem (39 px)  | 1,15       | Titre d'accueil                                                    |
+| `text-title`    | 1,953 rem (31 px)  | 1,2        | h1 de fiche                                                        |
+| `text-title-sm` | 1,5625 rem (25 px) | 1,25       | h2, titre de carte                                                 |
+| `text-lead`     | 1,25 rem (20 px)   | 1,45       | Chapeau                                                            |
+| `text-body`     | 1 rem (16 px)      | 1,6        | Texte courant (défaut)                                             |
+| `text-caption`  | 0,875 rem (14 px)  | 1,45       | Métadonnées ; écart assumé à l'échelle (12,8 px serait trop petit) |
 
 Les chiffres (distances, durées, prix) restent en `font-body` : Georgia a des chiffres de hauteurs inégales.
 
@@ -58,12 +58,12 @@ Les chiffres (distances, durées, prix) restent en `font-body` : Georgia a des c
 
 Variables CSS (pas d'utilitaires) ; `0ms` quand `prefers-reduced-motion: reduce` :
 
-| Variable | Valeur |
-|----------|--------|
-| `--motion-duration-fast` | 150 ms |
-| `--motion-duration-base` | 200 ms |
-| `--motion-duration-slow` | 250 ms |
-| `--motion-ease-out` | `cubic-bezier(0.2, 0, 0, 1)` |
+| Variable                 | Valeur                       |
+| ------------------------ | ---------------------------- |
+| `--motion-duration-fast` | 150 ms                       |
+| `--motion-duration-base` | 200 ms                       |
+| `--motion-duration-slow` | 250 ms                       |
+| `--motion-ease-out`      | `cubic-bezier(0.2, 0, 0, 1)` |
 
 Usage : `duration-[var(--motion-duration-fast)] ease-[var(--motion-ease-out)]`. La chorégraphie (transitions de vue) revient à Flow.
 

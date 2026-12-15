@@ -29,9 +29,11 @@ export default function Home() {
       </header>
 
       <section aria-labelledby="exemple" className="flex flex-col gap-4">
-        <h2 id="exemple" className="text-title-sm">Exemple de fiche</h2>
+        <h2 id="exemple" className="text-title-sm">
+          Exemple de fiche
+        </h2>
         <article className="overflow-hidden rounded-card border border-border bg-surface">
-          <div className="aspect-[3/2] bg-border" role="img" aria-label="Emplacement de la photo du sentier" />
+          <div className="aspect-[3/2] bg-border" aria-hidden="true" />
           <div className="flex flex-col gap-4 p-6">
             <div className="flex flex-col gap-1">
               <h3 className="text-title-sm">Sentier des Érables</h3>
@@ -40,16 +42,16 @@ export default function Home() {
             <p className="text-caption">4 km · 1 h 30 · Facile · Gratuit · Matin, après-midi</p>
             <p>
               <span className="font-medium text-brand">Pourquoi on l’aime : </span>
-              une boucle tranquille sous les érables. L’hiver, sors les raquettes : le sentier
-              est damé.
+              une boucle tranquille sous les érables. L’hiver, sors les raquettes : le sentier est
+              damé.
             </p>
             <div className="flex flex-wrap gap-2">
-              <a
-                href="#"
+              <button
+                type="button"
                 className="inline-flex min-h-touch items-center rounded-control bg-brand px-6 font-medium text-on-brand transition-colors duration-[var(--motion-duration-fast)] ease-[var(--motion-ease-out)] hover:bg-brand-hover"
               >
                 Itinéraire
-              </a>
+              </button>
               <button
                 type="button"
                 className="inline-flex min-h-touch items-center rounded-control border border-border-control px-6 font-medium text-fg"
@@ -62,7 +64,9 @@ export default function Home() {
       </section>
 
       <section aria-labelledby="couleurs" className="flex flex-col gap-4">
-        <h2 id="couleurs" className="text-title-sm">Couleurs</h2>
+        <h2 id="couleurs" className="text-title-sm">
+          Couleurs
+        </h2>
         <ul className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           {colors.map((c) => (
             <li key={c.name} className="flex flex-col gap-2">
@@ -74,7 +78,9 @@ export default function Home() {
       </section>
 
       <section aria-labelledby="typo" className="flex flex-col gap-4">
-        <h2 id="typo" className="text-title-sm">Typographie</h2>
+        <h2 id="typo" className="text-title-sm">
+          Typographie
+        </h2>
         <ul className="flex flex-col gap-4">
           {typeScale.map((t) => (
             <li key={t.name} className="flex flex-col">
