@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "artisan": {
+      "commit": "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730",
+      "computedHash": "18df68a9015693bd3c5aaf61b71dfdf19fdf2ac94c2247b0e8be71f8521a6d60",
+      "skillPath": "artisan/SKILL.md",
+      "source": "simota/agent-skills",
+      "sourceType": "github"
+    },
+    "atlas": {
+      "commit": "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730",
+      "computedHash": "ec9b81684a12ce9f8648e317e38739b2366c422193e988ee750da4e97cdd5dc8",
+      "skillPath": "atlas/SKILL.md",
+      "source": "simota/agent-skills",
+      "sourceType": "github"
+    },
+    "bolt": {
+      "commit": "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730",
+      "computedHash": "f38977e1b38cfa3d78e41259204d5a2e4854fddb3de73967ecf6a170a48d1029",
+      "skillPath": "bolt/SKILL.md",
+      "source": "simota/agent-skills",
+      "sourceType": "github"
+    },
+    "forge": {
+      "commit": "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730",
+      "computedHash": "826141d365b194748c2e92995552bef62504daad65a5886b28090719ea33c285",
+      "skillPath": "forge/SKILL.md",
+      "source": "simota/agent-skills",
+      "sourceType": "github"
+    },
+    "vision": {
+      "commit": "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730",
+      "computedHash": "b25585e057ba2b2d199a2e1cff3e21bf50e0fe5edadb925247f2c9b845eb8391",
+      "skillPath": "vision/SKILL.md",
+      "source": "simota/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
