@@ -41,6 +41,10 @@
   --border: var(--ofq-paper-300);
   --border-control: var(--ofq-stone-500);
   --focus: var(--ofq-forest-700);
+  /* PROTOTYPE (Forge, 2026-12-16) — text over photos and the dark overlay that
+     keeps it ≥ 4.5:1 whatever the photo. To be confirmed by Muse. */
+  --on-photo: var(--ofq-paper-50);
+  --scrim: var(--ofq-stone-900);
 
   /* Motion: 150–250 ms, deceleration only (direction D6) */
   --motion-duration-fast: 150ms;
@@ -74,6 +78,8 @@
   --color-border: var(--border);
   --color-border-control: var(--border-control);
   --color-focus: var(--focus);
+  --color-on-photo: var(--on-photo);
+  --color-scrim: var(--scrim);
   --color-transparent: transparent;
   --color-current: currentColor;
 }
@@ -98,6 +104,9 @@
   --text-title--line-height: 1.2;
   --text-display: 2.441rem;
   --text-display--line-height: 1.15;
+  /* PROTOTYPE (Forge) — home hero only, 2 steps above display (×1.25²) */
+  --text-hero: 3.815rem;
+  --text-hero--line-height: 1.05;
 
   /* Spacing: Tailwind's 4px multiplier is kept; allowed steps are
      1, 2, 4, 6, 8, 12, 16 (4–64px). 1 (4px) only for tight pairings. */
